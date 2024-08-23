@@ -43,4 +43,5 @@ Here is a full list of ModdedOption classes you can use:
 - `ModdedStringOption`
 - `ModdedToggleOption`
 
+## Example
 To see a full example of an options class, see [this file](https://github.com/All-Of-Us-Mods/MiraAPI/blob/master/MiraAPI.Example/ExampleOptions.cs).
