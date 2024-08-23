@@ -51,11 +51,6 @@ public class MyOptionsGroup : IModdedOptionGroup
 ```
 
 ### Example
-﻿```csharp
-public class CustomRoleSettings : IModdedOptionGroup
-{
-    public string GroupName => "Custom Role";
-    public Type AdvancedRole => typeof(CustomRole); 
-    [ModdedNumberOption("Testing level", min: 3, max: 9)] public float TestingLevel { get; set; } = 4;
-}
+```csharp
+hello
 ```
