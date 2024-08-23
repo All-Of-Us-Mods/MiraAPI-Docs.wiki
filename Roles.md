@@ -6,9 +6,6 @@ Roles are very simple in Mira API. There are 3 things you need to do to create a
 
 ## Example
 Below is a custom role class that we've wrote to demonstrate the Role API.
-We began by registering the role class using `[RegisterCustomRole]`
-Then we use either `RoleBehaviour`, `ImpostorRole` or `CrewmateRole` depending on the base role.
-We also implement the `ICustomRole` interface so we are able to customize our role.
 
 ```cs
     [RegisterCustomRole]
