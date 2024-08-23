@@ -43,7 +43,7 @@ Here is a full list of ModdedOption classes you can use:
 - `ModdedStringOption`
 - `ModdedToggleOption`
 
-## Example
+### Example
 ```csharp
 public class ExampleOptions : IModdedOptionGroup
 {
