@@ -21,7 +21,7 @@ Below is a custom role class that we've wrote to demonstrate the Role API.
     }
 ```
 
-### Role Options
+## Role Options
 
 You can also specify a role type for an option or option group.
 
