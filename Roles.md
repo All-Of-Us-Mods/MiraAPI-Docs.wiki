@@ -7,7 +7,7 @@ Roles are very simple in Mira API. There are 3 things you need to do to create a
 ### Example
 Below is a custom role class that we've wrote to demonstrate the Role API.
 
-```cs
+```csharp
     [RegisterCustomRole]
     public class CustomRole : ImpostorRole, ICustomRole
     {
@@ -51,7 +51,7 @@ public class MyOptionsGroup : IModdedOptionGroup
 ```
 
 ### Example
-﻿```cs
+﻿```csharp
 public class CustomRoleSettings : IModdedOptionGroup
 {
     public string GroupName => "Custom Role";
