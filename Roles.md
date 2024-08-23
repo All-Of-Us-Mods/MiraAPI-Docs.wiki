@@ -50,4 +50,12 @@ public class MyOptionsGroup : IModdedOptionGroup
 }
 ```
 
-An example can be found [here](https://github.com/All-Of-Us-Mods/MiraAPI/blob/master/MiraAPI.Example/Options/Roles/CustomRoleSettings.cs).
+### Example
+﻿```cs
+public class CustomRoleSettings : IModdedOptionGroup
+{
+    public string GroupName => "Custom Role";
+    public Type AdvancedRole => typeof(CustomRole); 
+    [ModdedNumberOption("Testing level", min: 3, max: 9)] public float TestingLevel { get; set; } = 4;
+}
+```
