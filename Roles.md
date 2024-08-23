@@ -18,7 +18,36 @@ Below is a custom role class that we've wrote to demonstrate the Role API.
         public ModdedRoleTeams Team => ModdedRoleTeams.Impostor;
         public LoadableAsset<Sprite> OptionsScreenshot => MiraAssets.Banner;
 
-        [ModdedNumberOption("Testing level", min: 3, max: 9, roleType: typeof(CustomRole))] public float testingLevel { get; set; } = 4;
-
     }
 ```
+
+### Role Options
+
+You can also specify a role type for an option or option group.
+
+To set the role type for an entire group, set the `AdvancedRole` property on that group like this: 
+```csharp
+public class MyOptionsGroup : IModdedOptionGroup
+{
+    public string GroupName => "My Options";
+    public Type AdvancedRole => typeof(MyRole); // this is the role that will have these options
+    
+    [ModdedNumberOption("Ability Uses", min: 0, max: 10)]
+    public float AbilityUses { get; set; } = 5f;
+}
+```
+
+To set the role type for individual options, specify the `roleType` parameter in the option like this:
+```csharp
+// this group doesnt specify a role, so it will show up in the global settings
+public class MyOptionsGroup : IModdedOptionGroup
+{
+    public string GroupName => "My Options";
+    
+    // this option will only show up in the settings for MyRole
+    [ModdedNumberOption("Ability Uses", min: 0, max: 10, roleType: typeof(MyRole))]
+    public float AbilityUses { get; set; } = 5f;
+}
+```
+
+An example can be found [here](https://github.com/All-Of-Us-Mods/MiraAPI/blob/master/MiraAPI.Example/Options/Roles/CustomRoleSettings.cs).
