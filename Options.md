@@ -15,7 +15,7 @@ public class MyOptionsGroup : IModdedOptionGroup
 ```
 
 You can access any group class using the `ModdedGroupSingleton` class like this:
-```
+```csharp
 // MyOptionsGroup is a class that implements IModdedOptionGroup
 var myGroup = ModdedGroupSingleton<MyOptionsGroup>.Instance; // gets the instance of the group
 System.Out.Console.WriteLine(myGroup.MyNumberOption); // prints the value of the option to the console
